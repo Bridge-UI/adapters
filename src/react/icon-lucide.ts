@@ -24,9 +24,11 @@ import {
   Code,
   Columns3,
   Download,
+  Ellipsis,
   Eye,
   EyeOff,
   Filter,
+  GripVertical,
   Heading1,
   Heading2,
   Heading3,
@@ -95,12 +97,17 @@ const icons = {
   chevronDown: ChevronDown,
   chevronLeft: ChevronLeft,
   listOrdered: ListOrdered,
+  moreHorizontal: Ellipsis,
   chevronRight: ChevronRight,
   chevronsLeft: ChevronsLeft,
+  gripVertical: GripVertical,
   strikethrough: Strikethrough,
   chevronsRight: ChevronsRight,
   chevronUpDown: ChevronsUpDown,
-} satisfies Record<SemanticIconName, unknown>;
+} satisfies Record<
+  "gripVertical" | "moreHorizontal" | SemanticIconName,
+  unknown
+>;
 
 /**
  * Builds a Lucide-backed {@link IconAdapter} for Bridge semantic icon names.

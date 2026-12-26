@@ -20,6 +20,8 @@ import {
   ClockIcon,
   CodeIcon,
   ColumnsIcon,
+  DotsSixVerticalIcon,
+  DotsThreeIcon,
   DownloadSimpleIcon,
   EyeIcon,
   EyeSlashIcon,
@@ -96,11 +98,16 @@ const icons = {
   chevronRight: CaretRightIcon,
   listOrdered: ListNumbersIcon,
   underline: TextUnderlineIcon,
+  moreHorizontal: DotsThreeIcon,
   chevronUpDown: CaretUpDownIcon,
   chevronsLeft: CaretDoubleLeftIcon,
+  gripVertical: DotsSixVerticalIcon,
   chevronsRight: CaretDoubleRightIcon,
   strikethrough: TextStrikethroughIcon,
-} satisfies Record<SemanticIconName, unknown>;
+} satisfies Record<
+  "gripVertical" | "moreHorizontal" | SemanticIconName,
+  unknown
+>;
 
 /**
  * Builds a Phosphor-backed {@link IconAdapter} for Bridge semantic icon names.

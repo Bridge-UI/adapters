@@ -27,9 +27,11 @@ import {
   faClock,
   faCode,
   faDownload,
+  faEllipsis,
   faEye,
   faEyeSlash,
   faFilter,
+  faGripVertical,
   faHeading,
   faInbox,
   faItalic,
@@ -157,11 +159,16 @@ const icons = {
   chevronDown: faChevronDown,
   chevronLeft: faChevronLeft,
   chevronsLeft: faAnglesLeft,
+  moreHorizontal: faEllipsis,
   chevronRight: faChevronRight,
   chevronsRight: faAnglesRight,
+  gripVertical: faGripVertical,
   strikethrough: faStrikethrough,
   warning: faTriangleExclamation,
-} satisfies Record<SemanticIconName, unknown>;
+} satisfies Record<
+  "gripVertical" | "moreHorizontal" | SemanticIconName,
+  unknown
+>;
 
 /**
  * Builds a Font Awesome-backed {@link IconAdapter} for Bridge semantic icon names.

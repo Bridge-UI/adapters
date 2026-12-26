@@ -8,6 +8,7 @@ import {
   ArrowDownTrayIcon,
   ArrowPathIcon,
   ArrowUturnLeftIcon,
+  Bars2Icon,
   Bars3Icon,
   BellIcon,
   BoldIcon,
@@ -24,6 +25,7 @@ import {
   ChevronUpIcon,
   ClockIcon,
   CodeBracketIcon,
+  EllipsisHorizontalIcon,
   ExclamationCircleIcon,
   ExclamationTriangleIcon,
   EyeIcon,
@@ -80,6 +82,7 @@ const icons = {
   panelLeft: Bars3Icon,
   code: CodeBracketIcon,
   loader: ArrowPathIcon,
+  gripVertical: Bars2Icon,
   underline: UnderlineIcon,
   success: CheckCircleIcon,
   chevronUp: ChevronUpIcon,
@@ -100,7 +103,11 @@ const icons = {
   chevronsLeft: ChevronDoubleLeftIcon,
   chevronsRight: ChevronDoubleRightIcon,
   quote: ChatBubbleBottomCenterTextIcon,
-} satisfies Record<SemanticIconName, unknown>;
+  moreHorizontal: EllipsisHorizontalIcon,
+} satisfies Record<
+  "gripVertical" | "moreHorizontal" | SemanticIconName,
+  unknown
+>;
 
 /**
  * Builds a Heroicons-backed {@link IconAdapter} for Bridge semantic icon names.

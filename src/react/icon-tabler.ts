@@ -22,10 +22,12 @@ import {
   IconClock,
   IconCode,
   IconColumns3,
+  IconDots,
   IconDownload,
   IconEye,
   IconEyeOff,
   IconFilter,
+  IconGripVertical,
   IconH1,
   IconH2,
   IconH3,
@@ -89,6 +91,7 @@ const icons = {
   success: IconCircleCheck,
   chevronUp: IconChevronUp,
   underline: IconUnderline,
+  moreHorizontal: IconDots,
   warning: IconAlertTriangle,
   chevronUpDown: IconSelector,
   calendar: IconCalendarMonth,
@@ -98,9 +101,13 @@ const icons = {
   listOrdered: IconListNumbers,
   chevronRight: IconChevronRight,
   chevronsLeft: IconChevronsLeft,
+  gripVertical: IconGripVertical,
   strikethrough: IconStrikethrough,
   chevronsRight: IconChevronsRight,
-} satisfies Record<SemanticIconName, unknown>;
+} satisfies Record<
+  "gripVertical" | "moreHorizontal" | SemanticIconName,
+  unknown
+>;
 
 /**
  * Builds a Tabler-backed {@link IconAdapter} for Bridge semantic icon names.

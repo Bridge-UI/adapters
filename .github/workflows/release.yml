@@ -117,4 +117,4 @@ jobs:
       - name: Publish package
         env:
           NPM_TAG: ${{ needs.build.outputs.npm_tag }}
-        run: npm publish packed/bridge-ui-adapters-*.tgz --tag "$NPM_TAG" --access public --provenance --ignore-scripts
+        run: npm publish ./packed/bridge-ui-adapters-*.tgz --tag "$NPM_TAG" --access public --provenance --ignore-scripts

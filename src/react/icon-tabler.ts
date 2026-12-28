@@ -104,10 +104,7 @@ const icons = {
   gripVertical: IconGripVertical,
   strikethrough: IconStrikethrough,
   chevronsRight: IconChevronsRight,
-} satisfies Record<
-  "gripVertical" | "moreHorizontal" | SemanticIconName,
-  unknown
->;
+} satisfies Record<SemanticIconName, unknown>;
 
 /**
  * Builds a Tabler-backed {@link IconAdapter} for Bridge semantic icon names.

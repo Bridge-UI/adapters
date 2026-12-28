@@ -104,10 +104,7 @@ const icons = {
   gripVertical: DotsSixVerticalIcon,
   chevronsRight: CaretDoubleRightIcon,
   strikethrough: TextStrikethroughIcon,
-} satisfies Record<
-  "gripVertical" | "moreHorizontal" | SemanticIconName,
-  unknown
->;
+} satisfies Record<SemanticIconName, unknown>;
 
 /**
  * Builds a Phosphor-backed {@link IconAdapter} for Bridge semantic icon names.

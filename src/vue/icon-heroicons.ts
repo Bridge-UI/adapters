@@ -104,10 +104,7 @@ const icons = {
   chevronsRight: ChevronDoubleRightIcon,
   quote: ChatBubbleBottomCenterTextIcon,
   moreHorizontal: EllipsisHorizontalIcon,
-} satisfies Record<
-  "gripVertical" | "moreHorizontal" | SemanticIconName,
-  unknown
->;
+} satisfies Record<SemanticIconName, unknown>;
 
 /**
  * Builds a Heroicons-backed {@link IconAdapter} for Bridge semantic icon names.

@@ -165,10 +165,7 @@ const icons = {
   gripVertical: faGripVertical,
   strikethrough: faStrikethrough,
   warning: faTriangleExclamation,
-} satisfies Record<
-  "gripVertical" | "moreHorizontal" | SemanticIconName,
-  unknown
->;
+} satisfies Record<SemanticIconName, unknown>;
 
 /**
  * Builds a Font Awesome-backed {@link IconAdapter} for Bridge semantic icon names.

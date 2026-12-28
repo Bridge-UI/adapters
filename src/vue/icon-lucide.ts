@@ -104,10 +104,7 @@ const icons = {
   strikethrough: Strikethrough,
   chevronsRight: ChevronsRight,
   chevronUpDown: ChevronsUpDown,
-} satisfies Record<
-  "gripVertical" | "moreHorizontal" | SemanticIconName,
-  unknown
->;
+} satisfies Record<SemanticIconName, unknown>;
 
 /**
  * Builds a Lucide-backed {@link IconAdapter} for Bridge semantic icon names.
